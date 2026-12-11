@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Кошка для Леры: как жить с аллергией</title>
+<meta name="claude:search" content="Тёмный сайт-гид для Леры о том, как завести беспородную кошку или кота при аллергии. Есть планы без таблеток и с лекарствами, таблица выбора питомца, чек-лист для дома, тест-визиты, иммунотерапия и вопросы-ответы. Похож на справочник по аллергии на кошек.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14131f;--s1:#1d1b2e;--s2:#262440;--line:#35325a;--tx:#ece9f5;--mut:#a29fc0;--ac:#6fd3c0;--wm:#f2b56b;--rd:#ff8c9a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Unbounded,Onest,system-ui,sans-serif;line-height:1.2;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.9rem,6vw,3.6rem)}h2{font-size:clamp(1.35rem,3.4vw,2rem)}h3{font-size:1.05rem;font-weight:500}
+p{margin:0 0 1em;max-width:70ch}a{color:var(--ac)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:10;background:rgba(20,19,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 18px;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--mut);padding:6px 12px;border-radius:99px;font-size:.9rem}
+nav a:hover,nav a:focus-visible{background:var(--s2);color:var(--tx);outline:none}
+.hero{padding:56px 0 40px;display:grid;gap:28px;grid-template-columns:1.3fr 1fr;align-items:center}
+.hero p{color:var(--mut);font-size:1.1rem}
+.cat{width:100%;max-width:340px;justify-self:center}
+.btn{display:inline-block;background:var(--ac);color:#0d2823;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:12px;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.btn.g{background:transparent;color:var(--tx);border:1px solid var(--line);margin-left:8px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.lead{color:var(--mut)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card p{color:var(--mut);margin:0;font-size:.95rem}
+.big{font-family:Unbounded,sans-serif;font-size:2rem;color:var(--ac);display:block;margin-bottom:6px}
+.warn{border-left:4px solid var(--wm);background:var(--s1);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.red{border-color:var(--rd)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button,.chips button{background:var(--s1);color:var(--mut);border:1px solid var(--line);padding:10px 16px;border-radius:12px;font:inherit;cursor:pointer}
+.tabs button[aria-selected=true],.chips button[aria-pressed=true]{background:var(--s2);color:var(--tx);border-color:var(--ac)}
+.panel[hidden]{display:none}
+ul.t{padding-left:1.2em;margin:0 0 1em}ul.t li{margin-bottom:.5em}
+.tag{display:inline-block;font-size:.8rem;padding:2px 10px;border-radius:99px;background:var(--s2);color:var(--ac);margin-right:6px}
+.tag.w{color:var(--wm)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--s1)}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.95rem}
+th{background:var(--s2);font-weight:600}tr:last-child td{border:0}
+.bar{display:grid;grid-template-columns:minmax(120px,210px) 1fr 34px;gap:12px;align-items:center;margin:10px 0;font-size:.93rem}
+.bar i{display:block;height:12px;border-radius:99px;background:var(--s2);overflow:hidden}
+.bar b{display:block;height:100%;background:linear-gradient(90deg,#6fd3c0,#8fb8ff);border-radius:99px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--s1);border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer}
+.row input{width:20px;height:20px;accent-color:#6fd3c0;flex:none}
+.row.done span{text-decoration:line-through;color:var(--mut)}
+.prog{height:10px;background:var(--s2);border-radius:99px;overflow:hidden;margin:6px 0 16px}
+.prog b{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.steps{counter-reset:s;display:grid;gap:12px;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 62px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--s2);color:var(--ac);display:grid;place-items:center;font-family:Unbounded,sans-serif;font-size:.9rem}
+.steps p{margin:0;color:var(--mut);font-size:.95rem}
+details{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:500}details p{margin:10px 0 0;color:var(--mut)}
+.sub{margin:26px 0 12px}.pr{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.pr a{font-size:.82rem;text-decoration:none;color:var(--tx);background:var(--s2);border:1px solid var(--line);padding:5px 11px;border-radius:99px}.pr a:hover,.pr a:focus-visible{border-color:var(--ac);color:var(--ac);outline:none}.pc h3{margin-bottom:.3em}.sum{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:18px 0}.sum .card b{display:block;font-family:Unbounded,sans-serif;font-size:1.25rem;color:var(--ac);margin:4px 0}.sum .card.w b{color:var(--wm)}
+footer{padding:30px 0 50px;color:var(--mut);font-size:.88rem;border-top:1px solid var(--line)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:32px}.cat{max-width:220px;order:-1}.bar{grid-template-columns:1fr 34px}.bar i{grid-column:1/-1;grid-row:2}.btn.g{margin:10px 0 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#start">Старт</a><a href="#why">Почему аллергия</a><a href="#plan">Решения</a><a href="#choose">Выбор кота</a><a href="#home">Дом</a><a href="#visits">Тест-визиты</a><a href="#asit">Иммунотерапия</a><a href="#shop">Товары</a><a href="#cost">Бюджет</a><a href="#faq">Вопросы</a>
+</div></nav>
+
+<main class="wrap">
+<header class="hero" id="start">
+<div>
+<h1>Лера, кошка в доме возможна</h1>
+<p>Здесь собрано, как завести обычную беспородную кошку или кота при аллергии: что работает без таблеток, что добавляет врач и как проверить питомца до взятия.</p>
+<a class="btn" href="#plan">Смотреть решения</a><a class="btn g" href="#home">Чек-лист для дома</a>
+</div>
+<svg class="cat" viewBox="0 0 200 200" role="img" aria-label="Силуэт кошки">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#6fd3c0"/><stop offset="1" stop-color="#8fb8ff"/></linearGradient></defs>
+<circle cx="100" cy="100" r="92" fill="#1d1b2e" stroke="#35325a" stroke-width="2"/>
+<path d="M52 128c-4-32 2-62 14-78l24 20c7-2 13-2 20 0l24-20c12 16 18 46 14 78-6 24-28 34-48 34s-42-10-48-34z" fill="url(#g)"/>
+<ellipse cx="82" cy="106" rx="7" ry="10" fill="#14131f"/><ellipse cx="118" cy="106" rx="7" ry="10" fill="#14131f"/>
+<path d="M94 124l6 6 6-6z" fill="#14131f"/><path d="M100 130v8M88 140c6 5 18 5 24 0" stroke="#14131f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
+</header>
+
+<section>
+<div class="grid">
+<div class="card"><span class="big">0</span><p>гипоаллергенных кошек среди беспородных. Аллерген есть у любой.</p></div>
+<div class="card"><span class="big">Fel d 1</span><p>главный белок-аллерген: в слюне, коже и выделениях, а не в самой шерсти.</p></div>
+<div class="card"><span class="big">до 47%</span><p>среднее снижение активного Fel d 1 на шерсти при специальном корме за 3 недели (данные производителя).</p></div>
+<div class="card"><span class="big">1 комната</span><p>спальня без кошки даёт самый заметный эффект среди бытовых мер.</p></div>
+</div>
+</section>
+
+<section id="why">
+<h2>Как устроена аллергия на кошек</h2>
+<p class="lead">Fel d 1 вырабатывают сальные железы кожи, слюнные и анальные железы. Кошка вылизывается, белок попадает на шерсть, оттуда в виде мелких частиц в воздух, на мебель и одежду. Частицы лёгкие и долго висят в воздухе.</p>
+<div class="grid">
+<div class="card"><h3>Признаки лёгкой реакции</h3><p>Насморк, чихание, зуд и слезотечение, покраснение кожи после контакта.</p></div>
+<div class="card"><h3>Признаки тяжёлой реакции</h3><p>Свистящее дыхание, кашель, одышка, отёк лица. Это повод к врачу до покупки кошки.</p></div>
+<div class="card"><h3>Что часто путают</h3><p>Реакцию на пыль, клещей и плесень. Анализ покажет, на что именно аллергия.</p></div>
+</div>
+<div class="warn red"><b>Стоп-сигнал.</b> Если есть приступы удушья или кашель с хрипами, сначала консультация аллерголога. Постоянный контакт может перейти в астму.</div>
+</section>
+
+<section id="plan">
+<h2>Решения: выбери свой путь</h2>
+<p class="lead">Лера не хочет таблеток, поэтому первая вкладка главная. Остальные для полноты картины.</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="a">Без таблеток</button>
+<button role="tab" aria-selected="false" data-t="b">С лекарствами</button>
+<button role="tab" aria-selected="false" data-t="c">Комбинированный</button>
+</div>
+
+<div class="panel" id="a">
+<div class="grid">
+<div class="card"><span class="tag">среда</span><h3>Зона без кошки</h3><p>Спальня закрыта для питомца всегда. Постель и подушки не контактируют с шерстью.</p></div>
+<div class="card"><span class="tag">воздух</span><h3>HEPA-очиститель</h3><p>В спальне и в комнате, где Лера проводит вечер. Фильтр H13 и выше, менять по инструкции.</p></div>
+<div class="card"><span class="tag">кошка</span><h3>Протирание</h3><p>Раз в неделю протирать кошку влажной салфеткой или мягкой влажной тканью: смывает слюну с шерсти.</p></div>
+<div class="card"><span class="tag">корм</span><h3>Корм со снижением Fel d 1</h3><p>Например Purina Pro Plan LiveClear. Это корм, не лекарство, но кошке его давать придётся. Если нельзя, пункт пропускаем.</p></div>
+<div class="card"><span class="tag">уборка</span><h3>Влажная уборка и пылесос с HEPA</h3><p>2-3 раза в неделю. Роботу-пылесосу можно доверить будни.</p></div>
+<div class="card"><span class="tag">личное</span><h3>Гигиена Леры</h3><p>Мыть руки после контакта, не тереть лицо, промывать нос солёным раствором, переодеваться после игр.</p></div>
+</div>
+</div>
+
+<div class="panel" id="b" hidden>
+<p>Это только справка. Выбирает и назначает врач, Лера может ничего из этого не принимать.</p>
+<div class="tw"><table>
+<tr><th>Средство</th><th>Что делает</th><th>Формат</th></tr>
+<tr><td>Антигистаминные 2-го поколения (цетиризин, лоратадин, фексофенадин)</td><td>Снимают чихание, зуд, насморк</td><td>Таблетки</td></tr>
+<tr><td>Назальные спреи с кортикостероидом</td><td>Уменьшают заложенность и воспаление</td><td>Спрей (не таблетки)</td></tr>
+<tr><td>Антигистаминные капли для глаз</td><td>Убирают зуд и слёзы</td><td>Капли</td></tr>
+<tr><td>Антигистаминный спрей в нос</td><td>Быстрое облегчение, действует в течение минут</td><td>Спрей</td></tr>
+<tr><td>Препараты для астмы (по назначению)</td><td>Контроль дыхательных симптомов</td><td>Ингалятор</td></tr>
+</table></div>
+<div class="warn">Спреи и капли таблетками не являются. Это компромисс, если симптомы только в носу и глазах.</div>
+</div>
+
+<div class="panel" id="c" hidden>
+<ul class="t">
+<li><b>База:</b> зона без кошки, HEPA, влажная уборка, гигиена.</li>
+<li><b>Если симптомы остаются:</b> назальный спрей и капли для глаз по рекомендации врача.</li>
+<li><b>Долгий план:</b> иммунотерапия аллергеном (см. ниже). Единственный способ снизить саму чувствительность.</li>
+<li><b>Если не помогло за 2-3 месяца:</b> честно обсудить с врачом, можно ли оставлять питомца.</li>
+</ul>
+</div>
+
+<h3 style="margin-top:28px">Что даёт больше всего (оценка 1-5)</h3>
+<p class="lead" style="font-size:.88rem">Ориентировочные баллы по бытовой практике и рекомендациям аллергологов, не клинические данные.</p>
+<div id="bars"></div>
+</section>
+
+<section id="choose">
+<h2>Как выбрать беспородную кошку</h2>
+<p class="lead">Породу выбирать не нужно. Важнее пол, возраст и проверка реакции.</p>
+<div class="chips" id="chips">
+<button aria-pressed="true" data-f="all">Все</button><button aria-pressed="false" data-f="sex">Пол</button><button aria-pressed="false" data-f="age">Возраст</button><button aria-pressed="false" data-f="care">Уход</button>
+</div>
+<div class="tw"><table id="tbl">
+<tr><th>Параметр</th><th>Лучше для Леры</th><th>Почему</th></tr>
+<tr data-g="sex"><td>Пол</td><td>Кошка</td><td>Самки обычно вырабатывают меньше Fel d 1, чем самцы</td></tr>
+<tr data-g="sex"><td>Кастрация</td><td>Кастрированный кот или стерилизованная кошка</td><td>У некастрированных котов уровень аллергена выше</td></tr>
+<tr data-g="age"><td>Возраст</td><td>Взрослая, от 1 года</td><td>Реакцию можно проверить заранее, у котят уровень меняется с ростом</td></tr>
+<tr data-g="age"><td>Приют или частная передержка</td><td>Взять на пробную передержку</td><td>Многие приюты разрешают «примерку» на 1-2 недели</td></tr>
+<tr data-g="care"><td>Шерсть</td><td>Любая, окрас не влияет</td><td>Гладкая и короткая проще убирать, но аллерген есть везде</td></tr>
+<tr data-g="care"><td>Здоровье кожи</td><td>Без перхоти и дерматита</td><td>Больная кожа даёт больше аллергена и перхоти</td></tr>
+<tr data-g="care"><td>Характер</td><td>Спокойная, не липнет к лицу</td><td>Меньше контакта с лицом, меньше реакций</td></tr>
+</table></div>
+<div class="warn">Реакция сильно зависит от конкретной кошки. Одна вызывает симптомы за 10 минут, другая почти нет. Поэтому проверка обязательна.</div>
+</section>
+
+<section id="home">
+<h2>Чек-лист подготовки дома</h2>
+<p class="lead">Нажимай на пункты. Прогресс сохраняется на этом устройстве.</p>
+<div class="prog"><b id="pb"></b></div>
+<div id="cl"></div>
+</section>
+
+<section id="visits">
+<h2>План тест-визитов</h2>
+<ol class="steps">
+<li><h3>Анализ у аллерголога</h3><p>Кожные пробы или IgE на эпителий кошки. Узнать, есть ли астма, и что именно вызывает реакцию.</p></li>
+<li><h3>Три визита к кошке</h3><p>По 1-2 часа, в закрытой комнате, раз в 3-4 дня. Гладить, брать на колени, играть.</p></li>
+<li><h3>Проверка ночью после визита</h3><p>Если дыхание и глаза в порядке через 24 часа, это хороший знак. Отёк, кашель и хрипы: стоп.</p></li>
+<li><h3>Пробная передержка</h3><p>1-2 недели дома с настоящей зоной без кошки и очистителем. Только после этого решение.</p></li>
+<li><h3>Контроль через 2-3 месяца</h3><p>Оценить, не растут ли симптомы. Если растут, вернуться к врачу.</p></li>
+</ol>
+</section>
+
+<section id="asit">
+<h2>Иммунотерапия (АСИТ)</h2>
+<p class="lead">Аллерголог вводит или даёт под язык малые дозы аллергена, чтобы организм привык. Это не таблетки на каждый день и единственный метод, который работает на причину.</p>
+<div class="grid">
+<div class="card"><h3>Срок</h3><p>Обычно 3-5 лет с поддерживающими дозами. Первые улучшения заметны через несколько месяцев.</p></div>
+<div class="card"><h3>Формы</h3><p>Подкожные инъекции в клинике или капли и пластинки под язык.</p></div>
+<div class="card"><h3>Кому подходит</h3><p>При подтверждённой аллергии на кошек и отсутствии противопоказаний. Решает врач.</p></div>
+<div class="card"><h3>Ограничение</h3><p>Результат индивидуален, эффект не гарантирован. Меры в доме всё равно нужны.</p></div>
+</div>
+</section>
+
+<section id="shop">
+<h2>Что купить и где</h2>
+<p class="lead">Кнопки ведут на поиск по каждому товару на Ozon, Wildberries, Яндекс Маркете и Мегамаркете. Так можно сравнить цены и отзывы в одном месте.</p>
+<h3 class="sub">Для кошки</h3>
+<div class="grid" id="shop-cat"></div>
+<h3 class="sub">Для Леры и дома</h3>
+<div class="grid" id="shop-lera"></div>
+<div class="warn">Средства от паразитов и любые препараты для кошки выбирает ветеринар по весу и возрасту. Корм без таблеток: Pro Plan LiveClear относится к кормам, а не к лекарствам.</div>
+<script>
+(function(){
+var M=[['Ozon','https://www.ozon.ru/search/?text='],['Wildberries','https://www.wildberries.ru/catalog/0/search.aspx?search='],['Яндекс Маркет','https://market.yandex.ru/search?text='],['Мегамаркет','https://megamarket.ru/catalog/?q=']];
+var cat=[['Корм Pro Plan LiveClear для кошек','Снижает активный Fel d 1 на шерсти','корм Pro Plan LiveClear для кошек'],['Комкующийся наполнитель','Меньше пыли: брать с пометкой «без пыли»','наполнитель для кошачьего туалета комкующийся без пыли'],['Закрытый лоток-домик','Меньше разброса наполнителя и аллергена','закрытый туалет для кошек'],['Миски на подставке','Керамика или металл, мыть ежедневно','миска для кошек керамическая'],['Автопоилка-фонтан','Кошки пьют больше, мочевая система здоровее','поилка фонтан для кошек'],['Переноска','Нужна для визитов к ветеринару','переноска для кошек'],['Когтеточка','Спасает мебель и диван','когтеточка столбик для кошек'],['Лежанка или домик','Своё место, чтобы не лезла в спальню','лежанка для кошек'],['Игрушки','Дразнилки с палкой: игра без контакта с лицом','дразнилка игрушка для кошек'],['Рукавица-щётка для вычёсывания','Вычёсывать лучше не Лере','щётка рукавица для кошек'],['Влажные салфетки для кошек','Для еженедельного протирания шерсти','влажные салфетки для кошек гипоаллергенные']];
+var lera=[['HEPA-очиститель воздуха','В спальню, фильтр H13 и выше','очиститель воздуха HEPA H13 для спальни'],['Пылесос с HEPA-фильтром','Или робот-пылесос с влажной уборкой','пылесос с HEPA фильтром'],['Робот-пылесос с влажной уборкой','Для будних дней','робот пылесос с влажной уборкой'],['Защитный чехол на матрас и подушку','Барьер от аллергенов и клещей','чехол на матрас от аллергенов'],['Хлопковое постельное бельё','Стирается при 60°C','постельное белье хлопок сатин'],['Солевой раствор для носа','Промывание, не лекарство','солевой раствор для промывания носа'],['Респиратор или маска FFP2','Для уборки лотка и вычёсывания','маска респиратор FFP2'],['Одноразовые перчатки','Для лотка','перчатки нитриловые'],['Липкие ролики для одежды','Снять шерсть после контакта','ролик липкий для чистки одежды'],['Спрей для обработки текстиля от аллергенов','Для мебели и штор','спрей от аллергенов для текстиля']];
+function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function r(id,a){document.getElementById(id).innerHTML=a.map(function(x){return'<div class="card pc"><h3>'+h(x[0])+'</h3><p>'+h(x[1])+'</p><div class="pr">'+M.map(function(m){return'<a href="'+m[1]+encodeURIComponent(x[2])+'" target="_blank" rel="noopener noreferrer">'+m[0]+'</a>'}).join('')+'</div></div>'}).join('')}
+r('shop-cat',cat);r('shop-lera',lera);
+})();
+</script>
+</section>
+
+<section id="cost">
+<h2>Сколько стоит кошка в месяц</h2>
+<p class="lead">Ориентировочные суммы в рублях по ценам российских маркетплейсов и ветклиник. Точные цены зависят от города и бренда, проверяй по ссылкам выше.</p>
+<div class="sum">
+<div class="card"><p>Кошка в месяц</p><b>5 000–9 500 ₽</b></div>
+<div class="card"><p>Для Леры и дома в месяц</p><b>600–2 000 ₽</b></div>
+<div class="card w"><p>Итого в месяц</p><b>5 600–11 500 ₽</b></div>
+<div class="card"><p>Старт, один раз</p><b>35 000–100 000 ₽</b></div>
+</div>
+<h3 class="sub">Ежемесячные расходы</h3>
+<div class="tw"><table>
+<tr><th>Статья</th><th>Руб. в месяц</th><th>Комментарий</th></tr>
+<tr><td>Корм (сухой и влажный)</td><td>2 500–4 500</td><td>Корм со снижением Fel d 1 обычно из верхней части диапазона</td></tr>
+<tr><td>Наполнитель</td><td>700–1 500</td><td>1-2 упаковки по 10 л</td></tr>
+<tr><td>Ветеринар (в среднем на месяц)</td><td>800–1 500</td><td>Осмотры, вакцинация, анализы, если что-то случится</td></tr>
+<tr><td>Средства от паразитов</td><td>300–600</td><td>По назначению ветеринара</td></tr>
+<tr><td>Игрушки, лакомства, когтеточки</td><td>500–1 000</td><td>Расходники и замена</td></tr>
+<tr><td>Уход (салфетки, щётка)</td><td>200–400</td><td>Влажные салфетки для еженедельного протирания</td></tr>
+<tr><td>Лере и дому</td><td>600–2 000</td><td>Фильтры HEPA, солевой раствор, стирка, перчатки, спреи для глаз и носа по назначению врача</td></tr>
+</table></div>
+<h3 class="sub">Расходы на старте (один раз)</h3>
+<div class="tw"><table>
+<tr><th>Статья</th><th>Руб.</th></tr>
+<tr><td>Приём аллерголога и анализы</td><td>3 000–8 000</td></tr>
+<tr><td>HEPA-очиститель для спальни</td><td>8 000–25 000</td></tr>
+<tr><td>Пылесос с HEPA или робот</td><td>10 000–40 000</td></tr>
+<tr><td>Лоток, миски, переноска</td><td>3 000–7 000</td></tr>
+<tr><td>Когтеточка, лежанка, игрушки</td><td>3 000–7 000</td></tr>
+<tr><td>Чехлы на матрас и бельё</td><td>2 000–6 000</td></tr>
+<tr><td>Стерилизация или кастрация, чипирование (если не сделаны в приюте)</td><td>4 000–10 000</td></tr>
+</table></div>
+<div class="warn">Это оценка, а не прайс. Беспородную кошку из приюта обычно отдают бесплатно, с прививками и стерилизацией, и это заметно снижает стартовый бюджет.</div>
+</section>
+
+<section id="faq">
+<h2>Вопросы и ответы</h2>
+<details><summary>Правда ли, что светлые кошки менее аллергенны?</summary><p>Нет. Окрас на количество Fel d 1 не влияет.</p></details>
+<details><summary>Можно ли привыкнуть, просто потерпев?</summary><p>Иногда симптомы слабеют, но у многих растут. Опираться на «само пройдёт» нельзя, особенно при кашле и хрипах.</p></details>
+<details><summary>Помогает ли ежедневное мытьё кошки?</summary><p>Эффект краткий, до нескольких дней, а стресс от мытья для кошки большой. Протирание влажной салфеткой проще и безопаснее.</p></details>
+<details><summary>Лоток чистит Лера?</summary><p>Лучше нет. Аллерген есть и в моче, поэтому лоток на другом члене семьи, в маске и перчатках.</p></details>
+<details><summary>Зачем HEPA, если шерсть убирается?</summary><p>Fel d 1 в воздухе в виде мелких частиц. Обычная уборка их поднимает, HEPA ловит.</p></details>
+<details><summary>Что делать, если симптомы усилились через месяц?</summary><p>Записаться к аллергологу. Вернуть кошку в приют или передать знакомым лучше, чем терпеть нарастающую астму.</p></details>
+</section>
+</main>
+
+<footer><div class="wrap">Справочная информация, не замена консультации врача. Перед решением о питомце аллергию лучше подтвердить у аллерголога.</div></footer>
+
+<script>
+(function(){
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+$$('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+$$('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b)});
+$$('.panel').forEach(function(p){p.hidden=p.id!==b.dataset.t})})});
+var bars=[['Кошка вне спальни',5],['HEPA-очиститель',4],['Влажная уборка',4],['Мытьё рук и смена одежды',3],['Корм со снижением Fel d 1',3],['Протирание кошки',2]];
+$('#bars').innerHTML=bars.map(function(b){return'<div class="bar"><span>'+b[0]+'</span><i><b style="width:'+b[1]*20+'%"></b></i><span>'+b[1]+'/5</span></div>'}).join('');
+$$('#chips button').forEach(function(b){b.addEventListener('click',function(){
+$$('#chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+$$('#tbl tr[data-g]').forEach(function(r){r.hidden=b.dataset.f!=='all'&&r.dataset.g!==b.dataset.f})})});
+var items=['Купить HEPA-очиститель для спальни','Решить, что спальня без кошки всегда','Убрать лишние ковры и тканевые шторы','Подобрать стирку постели при 60°C раз в неделю','Купить пылесос или робот с HEPA','Договориться, кто чистит лоток','Сдать анализ у аллерголога','Сделать 3 тест-визита к кошке','Договориться о пробной передержке'];
+var st={};try{st=JSON.parse(localStorage.getItem('lera-cl')||'{}')}catch(e){}
+function draw(){
+var n=0;$('#cl').innerHTML=items.map(function(t,i){var c=st[i];if(c)n++;
+return'<label class="row'+(c?' done':'')+'"><input type="checkbox" data-i="'+i+'"'+(c?' checked':'')+'><span>'+t+'</span></label>'}).join('');
+$('#pb').style.width=Math.round(n/items.length*100)+'%';
+$$('#cl input').forEach(function(x){x.addEventListener('change',function(){st[x.dataset.i]=x.checked;try{localStorage.setItem('lera-cl',JSON.stringify(st))}catch(e){}draw()})})}
+draw();
+})();
+</script>
+</body>
+</html>
